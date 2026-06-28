@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 📋 Task Tracker - Full Stack MERN Application
 
 A modern, production-ready Task Management Web Application built with the MERN Stack (MongoDB, Express.js, React.js, Node.js). Features a stunning dark-themed SaaS-style dashboard with full CRUD operations, search, filter, sort, and real-time UI updates.
